@@ -1,7 +1,7 @@
 # ============================================================
 #  FICHIER À MODIFIER SELON TES BESOINS
 #  - SERVICES : les services affichés sur les tablettes, par étage
-#  - NOTE     : le rappel affiché avec le transport
+#  - NOTES    : un rappel court, affiché avec une étape du formulaire
 # ============================================================
 DESTINATION = "Chebelley"
 FICHIER = "registre_chebelley"  # début du nom des fichiers téléchargés
@@ -37,7 +37,6 @@ SERVICES = {
     ],
 }
 
-NOTE = (
-    "Après avoir payé les frais de dépôt, le chauffeur récupère la facture de paiement auprès de la caissière "
-    "de Chebelley, puis la remet à la caissière de l’ADP. Conserver tous les justificatifs."
-)
+NOTES = {
+    "arrivee": "Gardez la facture. Donnez-la à la caissière de l’ADP.",
+}
